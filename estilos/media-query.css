@@ -1,0 +1,60 @@
+@charset "UTF-8";
+
+/* 
+Typical device breakpoints
+
+celular: até 768px
+tablet: 768-992px
+desktop: 992-1200px
+grandes telas: +1200px
+
+*/
+
+@media screen and (min-width: 768px) and (max-width:992px) {
+    body {
+        background-image: linear-gradient(to bottom, #666A73, #666A73, #212226);
+    }
+
+    section#login {
+        width: 75vw;
+        
+    }
+
+    section#login > div#imagem {
+        float: left;
+        width: 35%;
+        height: 100%;
+    }
+
+    section#login > div#formulario {
+        float: right;
+        width: 65%;
+        height: 100%;
+        border-top: 0px;
+        border-left: 1px solid black;
+    }
+}
+
+@media screen and (min-width: 992px) {
+    body {
+        background-image: linear-gradient(to bottom, #666A73, #666A73, #212226);
+    }
+
+    section#login {
+        width: 880px;
+    }
+
+    section#login > div#imagem {
+        float: left;
+        width: 35%;
+        height: 100%;
+    }
+
+    section#login > div#formulario {
+        float: right;
+        width: 65%;
+        height: 100%;
+        border-top: 0px;
+        border-left: 1px solid black;
+    }
+}

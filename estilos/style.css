@@ -5,7 +5,7 @@
 
 PRETO: #212226
 BRANCO: #D7D7D9
-CINZA CLARO: ##9FA3A6
+CINZA CLARO: #9FA3A6
 CINZA: #666A73
 CINZA ESCURO: #666A73
 */
@@ -37,11 +37,17 @@ section#login {
     transform: translate(-50%, -50%);
     overflow: hidden;
 
-    background-color: #D7D7D9;
+    background-color: #9FA3A6;
     height: 500px;
     width: 250px;
+
+    border: 1px solid black;
     border-radius: 20px;
-    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.600);
+
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.400);
+
+    transition: width .3s, height .3s;
+    transition-timing-function: ease;
 }
 
 section#login > div#imagem {
@@ -55,4 +61,5 @@ section#login > div#imagem {
 section#login > div#formulario {
     display: block;
     padding: 10px;
+    border-top: 1px solid black;
 }
