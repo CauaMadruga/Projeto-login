@@ -63,3 +63,14 @@ section#login > div#formulario {
     padding: 10px;
     border-top: 1px solid black;
 }
+
+div#formulario > h1 {
+    font-size: 1.8em;
+    text-align: center;
+    padding-bottom: 16px;
+}
+
+div#formulario > p {
+    font-size: 0.8em;
+    text-align: center;
+}

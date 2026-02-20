@@ -33,6 +33,10 @@ grandes telas: +1200px
         border-top: 0px;
         border-left: 1px solid black;
     }
+    div#formulario > p {
+    font-size: 1em;
+    text-align: center;
+}
 }
 
 @media screen and (min-width: 992px) {
@@ -57,4 +61,9 @@ grandes telas: +1200px
         border-top: 0px;
         border-left: 1px solid black;
     }
+
+    div#formulario > p {
+    font-size: 1em;
+    text-align: center;
+}
 }
