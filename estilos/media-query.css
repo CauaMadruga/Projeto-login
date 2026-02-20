@@ -17,7 +17,7 @@ grandes telas: +1200px
 
     section#login {
         width: 75vw;
-        
+        height: 380px;
     }
 
     section#login > div#imagem {
@@ -46,6 +46,17 @@ grandes telas: +1200px
 
     section#login {
         width: 880px;
+        height: 460px;
+    }
+
+    h1 {
+        padding-top: 20px;
+    }
+
+    form {
+        padding-top: 40px;
+        width: 80%;
+        margin: auto;
     }
 
     section#login > div#imagem {

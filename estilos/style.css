@@ -7,7 +7,7 @@ PRETO: #212226
 BRANCO: #D7D7D9
 CINZA CLARO: #9FA3A6
 CINZA: #666A73
-CINZA ESCURO: #666A73
+CINZA ESCURO: #212226
 */
 
 * {
@@ -34,11 +34,10 @@ section#login {
     position: absolute;
     top: 50%;
     left: 50%;
-    transform: translate(-50%, -50%);
     overflow: hidden;
 
     background-color: #9FA3A6;
-    height: 500px;
+    height: 550px;
     width: 250px;
 
     border: 1px solid black;
@@ -48,6 +47,7 @@ section#login {
 
     transition: width .3s, height .3s;
     transition-timing-function: ease;
+    transform: translate(-50%, -50%);
 }
 
 section#login > div#imagem {
@@ -67,10 +67,100 @@ section#login > div#formulario {
 div#formulario > h1 {
     font-size: 1.8em;
     text-align: center;
-    padding-bottom: 16px;
+    padding-bottom: 4px;
 }
 
 div#formulario > p {
     font-size: 0.8em;
     text-align: center;
+}
+
+form > div.campo {
+    width: 100%;
+    height: 50px;
+
+    background-color: #D7D7D9;
+    border: 1px solid black;
+    border-radius: 6px;
+
+    margin: 8px 0px;
+    padding-top: 8px;
+}
+
+form > div.campo > label {
+    display: none;
+}
+
+div.campo > span {
+    color: #212226;
+
+    width: 40px;
+    font-size: 2em;
+    padding: 2px;
+    padding-left: 6px;
+}
+
+div.campo > input {
+    background-color: #666A73;
+    border: none;
+    border-radius: 6px;
+
+    font-size: .9em;
+
+    width: calc(100% - 47px);
+    height: 100%;
+
+    padding: 10px;
+    transform: translateY(-12px);
+}
+
+form > input[type=submit] {
+    display: block;
+    width: 100%;
+    height: 50px;
+
+    margin-top: 20px;
+
+    background-color: #666A73;
+    border: 1px solid black;
+    border-radius: 8px;
+    color: #D7D7D9;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+form > input[type=submit]:hover {
+    transition: .2s;
+    background-color: #212226;
+    color: #D7D7D9;
+}
+
+form > a.botao {
+    display: block;
+    width: 100%;
+    height: 30px;
+
+    text-align: center;
+    text-decoration: none;
+
+    color: #212226;
+    background-color: #D7D7D9;
+    border: 1px solid black;
+    border-radius: 8px;
+
+    padding-top: 4px;
+    margin: auto;
+    margin-top: 20px;
+}
+
+form > a.botao:hover {
+    transition: .2s;
+    background-color: #212226;
+    color: #D7D7D9;
+}
+
+form > a.botao > span {
+    font-size: 0.8em;
 }
